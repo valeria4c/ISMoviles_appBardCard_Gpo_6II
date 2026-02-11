@@ -53,12 +53,12 @@ class Fotografo extends StatelessWidget {
               ),
               child: Row(
                 children: [
-                  // Avatar con imagen de red
+                  // Avatar con imagen de asset local
                   const CircleAvatar(
                     radius: 35,
                     backgroundColor: Colors.white24,
-                    backgroundImage: NetworkImage(
-                      'https://raw.githubusercontent.com/valeria4c/ISMoviles_appBardCard_Gpo_6I/refs/heads/main/descarga.jpg',
+                    backgroundImage: AssetImage(
+                      'assets/images/descarga.jpg',
                     ),
                   ),
                   const SizedBox(width: 20), // Espaciado horizontal
